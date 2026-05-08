@@ -1,0 +1,16 @@
+Product FAQ
+
+Refund Policy:
+Customers may request a refund within 30 days of purchase if they are not satisfied with the product. Refunds require proof of purchase and are processed within 5 to 7 business days.
+
+Subscription Cancellation:
+Customers can cancel subscriptions from the account settings page. Cancellation takes effect at the end of the current billing cycle.
+
+Login Issues:
+If a customer cannot log in, they should first reset their password. If the issue continues, they should clear browser cache or contact support with their registered email address.
+
+Data Export:
+Users can export their data from the dashboard settings page in CSV format.
+
+Supported Browsers:
+The product supports the latest versions of Chrome, Firefox, Safari, and Edge.
